@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yuin AI Webpage Monitor — 24/7 AI Webpage Monitor &amp; Deep Scraper on Telegram</title>
+<meta name="description" content="Yuin AI Webpage Monitor watches any webpage 24/7 and sends a smart semantic alert on Telegram only when your exact condition is met: price drops, restocks, doc or announcement updates. 7-day free trial, no credit card.">
+<meta property="og:title" content="Yuin AI Webpage Monitor — smart semantic alerts on Telegram">
+<meta property="og:description" content="Watch any webpage. Get a Telegram alert only when YOUR condition is met — price drops, restocks, doc changes. Free 7-day trial.">
+<meta property="og:url" content="https://yuin-ai-monitor.github.io/yuin-ai-webpage-monitor/">
+<link rel="canonical" href="https://yuin-ai-monitor.github.io/yuin-ai-webpage-monitor/">
+<style>
+  :root { --bg:#0b1220; --card:#111a2e; --line:#1f2b47; --txt:#e6ecf8; --muted:#8ea0c0; --accent:#26a5e4; --accent2:#5ee2a0; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; padding:0; background:var(--bg); color:var(--txt); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  a { color:var(--accent); text-decoration:none; }
+  .wrap { max-width:980px; margin:0 auto; padding:0 24px; }
+  header { padding:72px 0 48px; text-align:center; }
+  .badge { display:inline-block; font-size:13px; color:var(--accent2); border:1px solid var(--line); background:var(--card); padding:6px 12px; border-radius:999px; margin-bottom:18px; }
+  h1 { font-size: clamp(32px, 6vw, 56px); line-height:1.1; margin:0 0 16px; letter-spacing:-0.02em; }
+  h1 span { color:var(--accent); }
+  .sub { color:var(--muted); font-size: clamp(17px, 2.2vw, 21px); max-width:720px; margin:0 auto 30px; }
+  .cta { display:inline-block; background:var(--accent); color:#fff; font-weight:700; padding:14px 28px; border-radius:12px; font-size:18px; }
+  .cta:hover { filter:brightness(1.08); }
+  .cta-note { display:block; color:var(--muted); font-size:13px; margin-top:10px; }
+  section { padding:40px 0; border-top:1px solid var(--line); }
+  h2 { font-size:26px; margin:0 0 18px; letter-spacing:-0.01em; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .card h3 { margin:0 0 8px; font-size:17px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  .term { background:#0a0f1c; border:1px solid var(--line); border-radius:14px; padding:18px 20px; font:14px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; color:#cfe3ff; overflow-x:auto; }
+  .term .cmt { color:#6f83a8; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; }
+  .yes { color:var(--accent2); }
+  .no { color:#8ea0c0; }
+  footer { color:var(--muted); font-size:13px; padding:36px 0 60px; text-align:center; }
+  footer a { color:var(--muted); text-decoration:underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="badge">Telegram Bot · 7-day free trial · no credit card</div>
+    <h1>Watch any webpage.<br>Get a <span>smart</span> alert only when it matters.</h1>
+    <p class="sub">Yuin AI Webpage Monitor reads the page and pings you on Telegram only when <strong>your</strong> exact condition is true — price drops, restocks, documentation or announcement changes — filtering out ads and noise.</p>
+    <a class="cta" href="https://t.me/Yuin_Ai_bot?start=web">Open @Yuin_Ai_bot in Telegram</a>
+    <span class="cta-note">Free 7-day trial · optional USDT (BEP20) plans · no sign-up form</span>
+  </header>
+
+  <section>
+    <h2>Why another page monitor?</h2>
+    <p class="sub" style="margin:0 0 18px;max-width:none;font-size:16px">Classic monitors send a raw HTML diff for every rotating banner, related-product carousel and cart widget. You mute them and miss the thing you cared about.</p>
+    <table>
+      <tr><th></th><th>Classic monitors</th><th>Yuin AI Webpage Monitor</th></tr>
+      <tr><td>Trigger</td><td class="no">Raw HTML diff</td><td class="yes">Semantic condition in plain English</td></tr>
+      <tr><td>Noise</td><td class="no">Spammed by banners &amp; widgets</td><td class="yes">Ad noise filtered out</td></tr>
+      <tr><td>Price tracking</td><td class="no">Exact number only</td><td class="yes">"under $99" / "cheaper than last week"</td></tr>
+      <tr><td>Restock</td><td class="no">Missed or noisy</td><td class="yes">"size L is back in stock"</td></tr>
+      <tr><td>Docs &amp; announcements</td><td class="no">Whole-page diff</td><td class="yes">Only meaningful changes</td></tr>
+      <tr><td>Where it lives</td><td class="no">Another dashboard</td><td class="yes">A Telegram chat</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>One command to start</h2>
+    <div class="term">
+<span class="cmt"># price drop</span><br>
+/watch https://example.com/item | alert me when the price is under $99<br><br>
+<span class="cmt"># restock — a specific variant only</span><br>
+/watch https://example.com/t-shirt | notify me when size L is back in stock<br><br>
+<span class="cmt"># docs / changelog</span><br>
+/watch https://docs.example.com/changelog | tell me about any new version entry<br><br>
+<span class="cmt"># announcements / new promo codes</span><br>
+/watch https://example.com/newsroom | ping me when a new announcement is published
+    </div>
+  </section>
+
+  <section>
+    <h2>What it does</h2>
+    <div class="grid">
+      <div class="card"><h3>AI webpage monitor</h3><p>Watches any public URL 24/7 and checks your condition on every cycle.</p></div>
+      <div class="card"><h3>Deep scraper</h3><p>Reads rendered content and pulls out the part you actually care about, with a clean CSV export.</p></div>
+      <div class="card"><h3>Semantic alerts</h3><p>Describe the condition in plain language — the bot judges whether it is met.</p></div>
+      <div class="card"><h3>No noise</h3><p>Ads, promo banners, rotating widgets and unrelated sections are ignored.</p></div>
+      <div class="card"><h3>Telegram delivery</h3><p>Each alert lands in your chat with the matched snippet and a direct link.</p></div>
+      <div class="card"><h3>Restock &amp; price</h3><p>Limited stock, size-specific restocks, price drops and new coupon cases.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Pricing</h2>
+    <div class="grid">
+      <div class="card"><h3>Free 7-day trial</h3><p>Full monitoring for 7 days. No credit card. Press Start and your trial begins.</p></div>
+      <div class="card"><h3>Optional USDT plans</h3><p>Keep monitors running after the trial with a subscription in USDT on BEP20 (BNB Smart Chain). No card, no accidental charges.</p></div>
+    </div>
+  </section>
+
+  <section style="text-align:center">
+    <h2>Try it now</h2>
+    <p class="sub">Open the bot on Telegram, press Start, and send your first /watch command.</p>
+    <a class="cta" href="https://t.me/Yuin_Ai_bot?start=web">https://t.me/Yuin_Ai_bot</a>
+  </section>
+
+  <footer>
+    <a href="https://github.com/yuin-ai-monitor/yuin-ai-webpage-monitor">GitHub repository</a> · <a href="https://t.me/Yuin_Ai_bot">@Yuin_Ai_bot</a> · Developer: Eugene Lee
+  </footer>
+</div>
+</body>
+</html>
